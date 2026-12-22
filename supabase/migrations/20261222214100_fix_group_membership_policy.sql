@@ -1,2 +1,0 @@
-drop policy if exists "members read group membership" on public.conversation_group_members;
-create policy "members read group membership" on public.conversation_group_members for select to authenticated using (user_id=(select auth.uid()) or added_by=(select auth.uid()));
