@@ -1,0 +1,4 @@
+drop policy if exists "group members read messages" on public.group_messages;
+create policy "group members read messages" on public.group_messages for select to authenticated using (exists (select 1 from public.conversation_group_members m where m.group_id=group_messages.group_id and m.user_id=(select auth.uid())));
+drop policy if exists "group members send messages" on public.group_messages;
+create policy "group members send messages" on public.group_messages for insert to authenticated with check (sender_id=(select auth.uid()) and exists (select 1 from public.conversation_group_members m where m.group_id=group_messages.group_id and m.user_id=(select auth.uid())));
