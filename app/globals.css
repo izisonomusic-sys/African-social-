@@ -108,3 +108,92 @@
 .coinPage{padding-bottom:30px}.coinPage>h3{margin:8px 16px 26px;font-size:18px}.paymentProvider{margin:0 16px 22px;padding:17px 22px;border-radius:13px;border:1px solid #fe2c55;background:#ffe0e7;color:#222;font-weight:700}.paymentProvider.selected{box-shadow:inset 0 0 0 1px #fe2c55}.coinGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:0 16px}.coinPackage{border:1px solid #ddd;border-radius:20px;padding:24px 17px 17px;display:flex;flex-direction:column;gap:12px;background:#fff;min-width:0}.coinPackage.picked{border:2px solid #fe2c55;padding:23px 16px 16px}.coinPackage>b{font-size:16px}.coinPackage>strong{font-size:29px;white-space:nowrap}.coinPackage>strong small{font-size:17px;color:#999;font-weight:500}.coinPackage em{font-style:normal;color:#39b77b;font-weight:700;font-size:14px}.coinPackage>button{border:0;border-radius:13px;background:#fe003b;color:#fff;font-weight:700;padding:18px 5px;margin-top:8px}.coinCheckout{margin:18px 16px;padding:18px;border-radius:15px;background:#f5f5f5}.coinCheckout p{color:#777;font-size:13px}.coinCheckout .primary{width:100%}
 .promotionGoalList{margin-top:14px;padding:12px;background:#fafafa;border-radius:14px}.promotionGoalList h4{margin:4px 8px 12px;color:#777;font-size:14px}
 @media(max-width:430px){.coinPackage{padding:20px 13px 14px}.coinPackage.picked{padding:19px 12px 13px}.coinPackage>strong{font-size:25px}.coinPackage>strong small{font-size:14px}.coinPackage>button{padding:15px 3px;font-size:13px}.messagesHeader{height:64px}.cameraPreview{min-height:430px;height:68svh}}
+
+
+/* Fine sizing and polished creator workflows */
+.messagesPage{max-width:680px;padding-left:14px;padding-right:14px}
+.messagesHeader{height:64px;padding:0 12px;justify-content:center}
+.messagesHeader h2{font-size:20px;font-weight:800}
+.storiesStrip{gap:12px;padding:12px 8px 9px}
+.storyItem{flex-basis:66px;gap:5px}
+.storyAvatar{width:58px;height:58px;border-width:2px;padding:2px}
+.storyAvatar>span,.ownStory{font-size:18px}
+.storyItem small{font-size:9px;max-width:66px}
+.messageFilters{gap:7px;padding:8px 8px 10px}
+.messageFilters button{padding:9px 13px;border-radius:10px;font-size:13px}
+.activityRow{gap:12px;padding:14px 9px}
+.activityRow>span{width:52px;height:52px;font-size:25px;flex:none}
+.activityRow b{font-size:16px}
+.activityRow small{font-size:12px;line-height:1.35}
+.messageEmpty{min-height:35vh;padding:16px 12px}
+.messageEmpty>b{font-size:40px;margin-bottom:8px}
+.messageEmpty strong{font-size:17px}
+.messageEmpty p{font-size:13px;margin:10px 0;max-width:290px}
+.messageEmpty .primary{max-width:210px;padding:13px;margin-top:8px}
+.feedCreatorAvatar{flex:none;width:40px;height:40px}
+.feedCreatorAvatar .avatar{width:38px;height:38px;border:2px solid #fff;font-size:11px}
+.creatorInfo{gap:8px}
+.creatorInfo strong{margin-right:2px}
+.cameraPreview{height:min(70svh,720px);min-height:450px;border-radius:25px;background:radial-gradient(ellipse at 36% 55%,#777 0,#484342 35%,#292323 72%,#171515 100%)}
+.cameraTools{right:10px;top:14px;gap:9px;max-width:142px}
+.cameraTools button{display:flex;align-items:center;justify-content:flex-start;gap:8px;text-align:left;min-height:35px;padding:7px 11px;background:#111a;border:1px solid #ffffff12;font-size:13px;backdrop-filter:blur(8px)}
+.cameraTools button span{font-size:11px}
+.cameraCenter{inset:30% 19% 31%}
+.cameraCenter span{font-size:21px}
+.cameraCenter small{font-size:12px;line-height:1.5}
+.cameraEffects{position:absolute;left:12px;right:150px;bottom:112px;display:flex;align-items:center;gap:7px;overflow-x:auto;scrollbar-width:none}
+.cameraEffects>small{font-size:8px;letter-spacing:1px;color:#ddd;flex:none}
+.cameraEffects button{border:1px solid #ffffff38;border-radius:20px;background:#1119;color:#fff;padding:7px 9px;font-size:9px;white-space:nowrap}
+.cameraEffects button.selected{background:#fff;color:#111}
+.cameraBottomControls{bottom:16px;padding:0 8px}
+.cameraBottomControls>button{min-width:96px;padding:13px 18px;font-size:14px}
+.cameraModes{padding:13px 0 15px;gap:36px}
+.cameraPublish{padding:0 6px 18px}
+.studioQuickActions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:17px 0 24px}
+.studioQuickActions button{display:flex;align-items:center;gap:8px;text-align:left;border:1px solid #ededed;background:#fff;border-radius:12px;padding:12px 8px;color:#181818;min-width:0}
+.studioQuickActions button>b{display:grid;place-items:center;width:31px;height:31px;border-radius:9px;background:#ffe8ed;color:#e51f4b;font-size:18px;flex:none}
+.studioQuickActions button>span{display:grid;gap:4px;font-size:10px;font-weight:700;min-width:0}
+.studioQuickActions small{font-size:8px;color:#888;line-height:1.3;font-weight:500}
+.shopDashboardLinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:15px 0}
+.shopDashboardLinks button{border:1px solid #eee;background:#fff;border-radius:10px;text-align:left;padding:12px 10px;color:#252525;font-size:11px;font-weight:700}
+.audienceEditor{background:#fafafa;border:1px solid #eee;border-radius:12px;padding:13px;margin:8px 0 16px}
+.audienceEditor h4{font-size:12px;margin:8px 0;color:#555}
+.countryChoices,.genderChoices{display:flex;flex-wrap:wrap;gap:7px}
+.countryChoices button,.genderChoices button{border:1px solid #e5e5e5;border-radius:18px;background:#fff;color:#555;padding:7px 10px;font-size:10px}
+.countryChoices button.selected,.genderChoices button.selected{border-color:#fe2c55;background:#fff0f3;color:#d7193f;font-weight:700}
+.ageChoices{display:flex;gap:12px}
+.ageChoices label{display:flex;align-items:center;gap:8px;font-size:11px;color:#777}
+.ageChoices select{border:1px solid #ddd;border-radius:8px;background:white;padding:8px;color:#222}
+.audienceHint{display:block;color:#888;font-size:10px;line-height:1.5;margin-top:10px}
+.liveSetup{padding-bottom:24px}
+.livePreviewMock{height:260px;border-radius:18px;background:radial-gradient(circle at 50% 42%,#444,#171717 65%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;position:relative;text-align:center;padding:18px}
+.livePreviewBadge{position:absolute;top:14px;left:14px;background:#fe2c55;color:white;border-radius:6px;padding:6px 9px;font-size:9px;font-weight:800;letter-spacing:.5px}
+.livePreviewAvatar{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;background:#fe2c55;font-size:26px;font-weight:800}
+.livePreviewMock b{font-size:15px}
+.livePreviewMock small{max-width:240px;color:#bbb;font-size:11px;line-height:1.5}
+.liveStartButton{font-size:15px;padding:16px}
+.liveProviderNote{font-size:10px;color:#999;line-height:1.5}
+.liveFeatureList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.liveFeatureList span{border:1px solid #eee;border-radius:10px;padding:12px 9px;font-size:11px;color:#555}
+@media(max-width:600px){
+ .messagesPage{padding-left:12px;padding-right:12px}
+ .messagesHeader{height:58px}
+ .messageFilters button{padding:8px 12px;font-size:12px}
+ .activityRow{padding:12px 7px}
+ .messageEmpty{min-height:32vh}
+ .cameraPreview{height:66svh;min-height:420px}
+ .cameraTools{right:8px;gap:7px;max-width:124px}
+ .cameraTools button{min-height:31px;padding:6px 8px;font-size:11px}
+ .cameraTools button span{font-size:10px}
+ .cameraEffects{right:132px;bottom:103px;gap:5px}
+ .cameraEffects button{padding:6px 7px;font-size:8px}
+ .recordButton{width:82px;height:82px}
+ .recordButton span{width:60px;height:60px}
+ .cameraBottomControls>button{min-width:85px;padding:12px 13px}
+ .studioQuickActions{gap:6px}
+ .studioQuickActions button{display:grid;justify-items:center;text-align:center;padding:10px 4px}
+ .studioQuickActions button>span{font-size:9px}
+ .studioQuickActions small{font-size:8px}
+ .shopDashboardLinks{gap:7px}
+ .livePreviewMock{height:235px}
+}
