@@ -231,3 +231,44 @@
  .recordButton span{width:55px;height:55px}
  .messagesPage .messageEmpty{min-height:28vh}
 }
+
+
+/* Messaging and creator workspaces */
+.messagesHeader{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.messagesHeader button{border:0;background:transparent;font-size:26px;color:#171717;min-width:34px}
+.messageSearch{padding:8px 18px}
+.messageSearch .field{width:100%;border-radius:12px}
+.contactResults{padding:0 18px;display:grid;gap:5px}
+.contactResults .productRow{width:100%;text-align:left}
+.conversationList{padding:6px 14px 100px;display:grid;gap:3px}
+.conversationItem{display:flex;align-items:center;gap:12px;width:100%;padding:10px 7px;border:0;background:transparent;text-align:left;color:#171717}
+.conversationAvatar{width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;background:#f0f0f0;font-weight:800}
+.conversationItem>span:last-child{display:grid;gap:4px;min-width:0}
+.conversationItem small{color:#888;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:68vw}
+.conversationMessages{display:flex;flex-direction:column;gap:9px;padding:16px 14px 95px;overflow:auto;min-height:48vh}
+.messageBubble{display:flex;flex-direction:column;gap:4px;max-width:82%;padding:10px 13px;border-radius:16px;background:#f1f1f1;color:#181818;align-self:flex-start;overflow-wrap:anywhere}
+.messageBubble.mine{align-self:flex-end;background:#fe2c55;color:#fff}
+.messageBubble small{font-size:10px;opacity:.7;align-self:flex-end}
+.messageComposer{position:sticky;bottom:78px;display:flex;gap:8px;padding:10px 12px;background:#fff;border-top:1px solid #eee}
+.messageComposer .field{min-width:0;flex:1;border-radius:22px}
+.messageComposer .primary{padding:0 15px;white-space:nowrap}
+.liveStudioPreview{position:relative;overflow:hidden;min-height:390px;border-radius:20px;background:#151515;color:#fff}
+.liveCameraPreview{width:100%;height:390px;object-fit:cover;display:block}
+.liveStudioPreview .livePreviewBadge{position:absolute;z-index:2;top:12px;left:12px}
+.livePreviewOverlay{position:absolute;left:0;right:0;bottom:0;padding:55px 16px 18px;display:grid;gap:7px;background:linear-gradient(transparent,#000b)}
+.livePreviewOverlay span{font-size:12px;color:#ddd}
+.liveStudioActions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.liveStudioActions button{border:1px solid #ddd;border-radius:22px;padding:10px 14px;background:#fff;color:#171717}
+.liveStudioActions .primary{background:#fe2c55;color:#fff;border:0}
+.liveProviderNote{display:block;color:#777;font-size:12px;line-height:1.5;margin:12px 0}
+.storeOrderList{display:grid;gap:8px}
+.storeOrderList .creatorForm{margin:12px 0}
+.walletCompact{padding:20px;border:1px solid #eee;border-radius:16px;background:#fff}
+.walletCompact h1{font-size:26px;margin:8px 0}
+.walletCompact p,.walletCompact small{color:#777}
+@media(max-width:430px){
+ .messageComposer{bottom:72px}
+ .conversationMessages{min-height:44vh}
+ .liveStudioPreview,.liveCameraPreview{min-height:340px;height:340px}
+ .liveStudioActions button{font-size:12px;padding:9px 11px}
+}
