@@ -474,3 +474,10 @@
 
 .creatorCameraPage:has(.videoDetailsForm) .cameraPreview,.creatorCameraPage:has(.videoDetailsForm) .cameraModes{display:none!important}
 .creatorCameraPage:has(.videoDetailsForm) .cameraPublish{padding-top:18px}
+
+@media(max-width:600px){
+ .soundDisc{bottom:104px!important;right:18px!important;z-index:8}
+ .videoActions{bottom:112px!important}
+ .creatorInfo{bottom:112px!important}
+ .videoTag{bottom:210px!important}
+}
