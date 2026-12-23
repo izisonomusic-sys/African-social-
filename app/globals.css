@@ -371,3 +371,63 @@
 .campaignRule p{font-size:12px;line-height:1.5;color:#666;margin:6px 0 0}
 .creatorForm .muted,.campaignCard .muted{font-size:11px;line-height:1.5;color:#888}
 @media(max-width:430px){.formGridTwo{grid-template-columns:1fr}.creatorForm{padding:14px}.campaignCard{padding:14px}}
+
+
+/* Profil : raccourcis compacts, alignés et navigation supérieure sur une seule ligne */
+.profilePage{overflow-x:hidden}
+.profileHeaderActions{height:58px!important;padding:0 18px!important;display:flex!important;align-items:center!important;gap:18px!important;border:0!important}
+.profileHeaderActions>span{flex:1}
+.profileHeaderActions button{width:30px;height:38px;display:grid;place-items:center;padding:0!important;font-size:23px!important}
+.profileHeaderActions .profileMenuButton{font-size:25px!important;margin-left:1px}
+.profileTopActions{display:none!important}
+.tiktokProfile{padding:8px 16px 24px!important}
+.profileIdentity{margin:5px 0 15px!important;gap:18px!important}
+.profileAvatarLight{width:92px!important;height:92px!important;font-size:36px!important}
+.profileIdentityText h1{font-size:21px!important;margin-bottom:5px!important}
+.statsLight{gap:24px!important;margin:12px 0 17px!important}
+.statsLight span{min-width:56px!important;font-size:12px!important}
+.statsLight b{font-size:19px!important}
+.editProfileButton{min-height:42px!important;padding:10px 16px!important;border-radius:9px!important;font-size:13px!important}
+.profileBio{margin:12px 0 15px!important;font-size:13px!important}
+.profileShortcuts{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:7px!important;overflow:visible!important;padding:3px 0 13px!important}
+.profileShortcuts button{min-width:0!important;width:100%!important;min-height:72px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:6px!important;padding:8px 3px!important;border-radius:12px!important;font-size:10px!important;line-height:1.2!important;white-space:normal!important;text-align:center!important;box-shadow:0 1px 3px #00000008}
+.shortcutIcon{width:28px!important;height:28px!important;border-radius:9px!important;font-size:15px!important}
+.profileTabs{height:46px!important;margin:0 -16px!important}
+.profileTabs button{font-size:22px!important}
+.profileVideoGrid{min-height:230px!important}
+.profileEmpty{min-height:230px!important}
+@media(max-width:380px){
+ .profileHeaderActions{gap:12px!important;padding:0 14px!important}
+ .tiktokProfile{padding-left:12px!important;padding-right:12px!important}
+ .profileShortcuts{gap:5px!important}
+ .profileShortcuts button{font-size:9px!important;min-height:68px!important}
+ .statsLight{gap:16px!important}
+}
+/* Publication : plein écran, commandes lisibles et pas de barre de navigation superposée */
+.creatorCameraPage{min-height:100svh!important;padding:8px 12px 18px!important;display:flex;flex-direction:column;gap:8px}
+.cameraTop{height:48px!important;flex:none}
+.cameraPreview{height:min(70svh,690px)!important;min-height:390px!important;flex:none;border-radius:22px!important;background:radial-gradient(ellipse at 48% 42%,#39343a 0,#242126 48%,#111 100%)!important}
+.cameraTools{gap:9px!important;right:10px!important;top:12px!important}
+.cameraTools button{min-width:122px;text-align:left!important;padding:8px 11px!important;background:#171717c9!important;font-size:11px!important}
+.cameraCenter{inset:25% 18% 27%!important}
+.cameraCenter span{font-size:21px!important}
+.cameraEffects{gap:6px!important;bottom:92px!important;left:12px!important;right:12px!important}
+.cameraEffects button{padding:7px 10px!important;font-size:10px!important}
+.cameraBottomControls{bottom:14px!important}
+.cameraBottomControls>button:last-child{padding:12px 22px!important;border-radius:24px!important}
+.cameraModes{margin:2px auto 0!important;max-width:360px!important}
+.cameraPublish{padding:4px 2px 18px!important}
+.cameraPublish .field{background:#181818!important;border-color:#333!important;color:#fff!important}
+.cameraPublish .primary{margin-top:8px!important}
+.studioTabs{position:sticky;top:66px;z-index:3;background:#fff;padding:5px 0}
+.studioChartLegend{display:flex;align-items:center;justify-content:space-between;margin:4px 0 0;color:#777;font-size:11px}
+.studioChartLegend span{display:flex;align-items:center;gap:7px}
+.studioChartLegend i{width:8px;height:8px;border-radius:50%;background:#fe2c55}
+.trafficSources{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:18px 0 10px;padding:15px;border:1px solid #eee;border-radius:13px;background:#fff}
+.trafficSources h3{margin:0 0 7px;font-size:14px}
+.trafficSources p{margin:0;color:#777;font-size:11px;line-height:1.5}
+.trafficPending{flex:none;padding:5px 8px;border-radius:20px;background:#f6f6f6;color:#777;font-size:9px}
+.studioAudienceMetrics{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:10px 0}
+.studioAudienceMetrics>div{display:grid;gap:5px;padding:13px;border:1px solid #eee;border-radius:11px;background:#fafafa}
+.studioAudienceMetrics b{font-size:19px}
+.studioAudienceMetrics small{font-size:10px;color:#777}
