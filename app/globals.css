@@ -533,3 +533,22 @@
 .creatorCameraPage .cameraOptionPanel button.selected{background:white;color:#111}
 .creatorCameraPage .cameraTop{height:60px}
 @media(max-height:650px){.creatorCameraPage .cameraTools{gap:5px!important;top:58px!important}}
+
+/* Promotion: compact, consistent controls */
+.promotionPage{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#16181d;background:#f1f1f2}
+.promotionPage .promotionCard{background:#fff;border-radius:16px;padding:18px;margin:12px 0;border:0}
+.promotionPage .promotionCard h3{font-size:18px;line-height:1.3;font-weight:700;margin:0 0 14px}
+.promotionPage .promotionTarget{display:flex;align-items:center;gap:14px;text-align:left;background:transparent;border:0;padding:13px 2px;width:100%;color:#16181d;border-radius:8px}
+.promotionPage .promotionTarget span:not(.promoGlyph){flex:1}
+.promotionPage .promotionTarget strong{font-weight:500;font-size:16px}
+.promotionPage .promotionTarget small{display:block;color:#777;font-size:13px;line-height:1.4}
+.promotionPage .promotionTarget i{margin-left:auto;color:#a3a3a3;font-style:normal;font-size:22px}
+.promotionPage .promotionTarget.chosen i{color:#fe2c55}
+.promotionPage .promoGlyph{display:inline-flex;font-size:25px;flex-shrink:0;color:#16181d}
+.promotionPage .promotionChoices button.chosen,.promotionPage .genderChoices button.selected{border:1px solid #fe2c55;color:#e91c46;background:#fff}
+.promotionPage .promotionTabs button.active{border-bottom:3px solid #16181d;color:#16181d}
+.promotionPage input[type=range],.promotionPage input[type=checkbox]{accent-color:#fe2c55}
+.promotionPage .audienceEditor{background:#fff;border:0;padding:8px 0}
+.promotionPage .rangeLabel{display:block;font-size:15px;font-weight:600;margin:14px 0}
+.promotionPage .rangeLabel input{display:block;width:100%;margin:14px 0}
+.promotionPage .drawerShade .profileDrawer h3{font-size:19px;font-weight:700}
