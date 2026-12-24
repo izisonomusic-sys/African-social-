@@ -481,3 +481,39 @@
  .creatorInfo{bottom:112px!important}
  .videoTag{bottom:210px!important}
 }
+
+/* Immersive feed: one compact rail, above the fixed navigation */
+.videoPage .videoActions{right:12px!important;bottom:155px!important;gap:clamp(8px,1.7dvh,17px)!important;z-index:5}
+.videoActions button:not(.feedFollowAvatar){gap:2px!important;min-width:44px}
+.videoActions b{display:grid;place-items:center;font-size:clamp(23px,6vw,32px)!important;line-height:1!important}
+.videoActions small{font-size:10px!important;line-height:1.1}
+.videoActions button:has(b svg) small{max-width:58px;overflow:hidden;text-overflow:ellipsis}
+.videoActions .feedFollowAvatar{margin-bottom:4px}
+.videoPage .soundDisc{bottom:90px!important;right:15px!important;z-index:6;width:44px;height:44px;border:5px solid #555;background:#171717;display:grid;place-items:center;color:white;font-size:21px}
+.videoPage .creatorInfo{bottom:105px!important;right:72px!important}
+.videoPage .creatorInfo small{display:flex;align-items:center;gap:7px}
+.videoPage .videoTag{bottom:205px!important}
+@media(max-height:700px){.videoPage .videoActions{gap:7px!important;bottom:137px!important}.videoActions b{font-size:23px!important}.videoPage .soundDisc{bottom:83px!important;width:39px;height:39px}.videoPage .creatorInfo{bottom:95px!important}}
+/* Camera view: full bleed, compact tools and shutter */
+.app:has(.creatorCameraPage) .bottomNav{display:none!important}
+.creatorCameraPage{height:100dvh;min-height:0!important;overflow:hidden;padding:0!important;position:relative;background:#090909}
+.creatorCameraPage .cameraTop{position:absolute;z-index:4;top:env(safe-area-inset-top,0px);left:0;right:0;height:58px;padding:0 18px;pointer-events:none}
+.creatorCameraPage .cameraTop button{pointer-events:auto}
+.creatorCameraPage .cameraTop span{background:#17171799;padding:9px 15px;border-radius:22px;font-size:14px}
+.creatorCameraPage .cameraPreview{position:absolute;inset:0 0 65px;height:auto!important;min-height:0!important;border-radius:0 0 20px 20px;background:radial-gradient(ellipse at 45% 45%,#494444,#171515 70%)}
+.creatorCameraPage .cameraLiveVideo{width:100%;height:100%;object-fit:cover}
+.creatorCameraPage .cameraTools{top:70px!important;right:12px!important;gap:clamp(6px,1.3dvh,14px)!important}
+.creatorCameraPage .cameraTools button{min-width:40px!important;width:40px;height:36px;padding:5px!important;background:#17171766!important;border-radius:50%;display:grid;place-items:center;font-size:23px!important}
+.creatorCameraPage .cameraTools button span{display:none}
+.creatorCameraPage .cameraCenter{inset:22% 18% 33%!important}
+.creatorCameraPage .cameraEffects{bottom:145px!important;left:12px!important;right:12px!important;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+.creatorCameraPage .cameraEffects button{white-space:nowrap}
+.creatorCameraPage .cameraBottomControls{bottom:22px!important;left:12%;right:12%;justify-content:space-between}
+.creatorCameraPage .recordButton{width:78px;height:78px;padding:4px!important;border:4px solid white;background:transparent!important}
+.creatorCameraPage .recordButton span{width:60px;height:60px}
+.creatorCameraPage .cameraBottomControls>button:last-child{padding:9px 13px!important}
+.creatorCameraPage .cameraModes{position:absolute;bottom:0;left:0;right:0;height:65px;margin:0!important;padding:0!important;align-items:center;gap:26px;max-width:none!important}
+.creatorCameraPage .cameraPublish{display:none}
+.creatorCameraPage:has(.videoDetailsForm) .cameraPublish{display:block;padding:70px 18px 20px!important;overflow:auto;height:100dvh}
+.creatorCameraPage:has(.videoDetailsForm) .cameraModes{display:none}
+.creatorCameraPage .cameraLogin{padding-top:100px}
