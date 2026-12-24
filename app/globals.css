@@ -517,3 +517,7 @@
 .creatorCameraPage:has(.videoDetailsForm) .cameraPublish{display:block;padding:70px 18px 20px!important;overflow:auto;height:100dvh}
 .creatorCameraPage:has(.videoDetailsForm) .cameraModes{display:none}
 .creatorCameraPage .cameraLogin{padding-top:100px}
+
+.creatorCameraPage .cameraDurations{position:absolute;bottom:112px;left:12px;right:12px;display:flex;justify-content:center;gap:8px;z-index:3}
+.creatorCameraPage .cameraDurations button{background:#17171788;color:white;border:0;border-radius:20px;padding:7px 12px;font-size:13px}
+.creatorCameraPage .cameraDurations button.selected{background:white;color:#111}
