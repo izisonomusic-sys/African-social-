@@ -521,3 +521,15 @@
 .creatorCameraPage .cameraDurations{position:absolute;bottom:112px;left:12px;right:12px;display:flex;justify-content:center;gap:8px;z-index:3}
 .creatorCameraPage .cameraDurations button{background:#17171788;color:white;border:0;border-radius:20px;padding:7px 12px;font-size:13px}
 .creatorCameraPage .cameraDurations button.selected{background:white;color:#111}
+
+/* Camera: tools on the right, settings shown only on demand */
+.creatorCameraPage .cameraTools{display:flex!important;flex-direction:column;align-items:flex-end;gap:12px!important;top:72px!important;right:14px!important}
+.creatorCameraPage .cameraTools button{width:40px;height:40px;min-width:40px!important;display:flex;align-items:center;justify-content:center;background:#17171755!important;color:white;border:0;border-radius:50%;font-size:23px!important}
+.creatorCameraPage .cameraTools.expanded button:not(.cameraExpand){width:auto;gap:9px;padding:8px 12px!important;border-radius:22px}
+.creatorCameraPage .cameraTools.expanded button span{display:inline!important;font-size:13px}
+.creatorCameraPage .cameraExpand{background:transparent!important}
+.creatorCameraPage .cameraOptionPanel{position:absolute;bottom:145px;left:12px;right:12px;z-index:6;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.creatorCameraPage .cameraOptionPanel button{background:#222c;color:white;border:1px solid #ffffff40;border-radius:22px;padding:9px 14px}
+.creatorCameraPage .cameraOptionPanel button.selected{background:white;color:#111}
+.creatorCameraPage .cameraTop{height:60px}
+@media(max-height:650px){.creatorCameraPage .cameraTools{gap:5px!important;top:58px!important}}
