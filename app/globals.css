@@ -555,3 +555,26 @@
 
 /* Compact promotion and profile layout */
 .promotionGoalList .compactGoal{min-height:40px!important;padding:6px 8px!important;gap:10px!important;margin:0!important;align-items:center!important}.promotionGoalList .compactGoal strong{font-size:14px!important;font-weight:500!important;line-height:1.25!important;flex:1;text-align:left}.promotionGoalList .compactGoal .promoGlyph{width:22px!important;height:22px!important;display:grid;place-items:center}.promotionGoalList .compactGoal svg{width:20px!important;height:20px!important}.promotionGoalList .compactGoal i{font-size:19px!important}.profilePage .tiktokProfile{padding-top:4px!important}.profilePage .profileIdentity{gap:10px!important;margin-bottom:8px!important}.profilePage .profileAvatarLight{width:56px!important;height:56px!important;font-size:22px!important}.profilePage .profileIdentityText h1{font-size:19px!important;margin:0!important}.profilePage .profileIdentityText p{margin:2px 0!important;font-size:13px!important}.profilePage .profileShortcuts{gap:6px!important}.profilePage .profileShortcuts button{padding:8px 4px!important;font-size:12px!important;min-height:0!important}.profilePage .statsLight{margin:8px 0!important}.profilePage .profileBio{margin:6px 0!important}
+
+/* Desktop discovery feed: light navigation rail and portrait video */
+@media(min-width: 900px){
+ .app:has(.videoFeed){--rail:240px;background:#fff;color:#161823}
+ .app:has(.videoFeed) .videoFeed{margin-left:var(--rail);background:#fff;height:100dvh}
+ .app:has(.videoFeed) .videoPage{width:min(440px,calc((100dvh - 100px)*.5625));max-width:none;height:calc(100dvh - 100px);min-height:0;margin:76px auto 24px;border-radius:12px;overflow:hidden}
+ .app:has(.videoFeed) .feedTop{left:var(--rail);right:0;height:64px;background:#fff;color:#161823;justify-content:center;border-bottom:1px solid #eee}
+ .app:has(.videoFeed) .feedTabs{background:transparent;border:0;flex:0 1 auto;margin:0;gap:20px}
+ .app:has(.videoFeed) .feedTabs button{color:#555;text-shadow:none}
+ .app:has(.videoFeed) .feedTabs button.active{color:#161823;background:transparent;border:0}
+ .app:has(.videoFeed) .feedTabs button.active:after{background:#fe2c55}
+ .app:has(.videoFeed) .searchIcon{color:#161823}
+ .app:has(.videoFeed) .bottomNav{position:fixed;left:0;top:0;bottom:0;right:auto;transform:none;width:var(--rail);height:100dvh;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:8px;padding:90px 18px 20px;background:#fff;border:0;border-right:1px solid #e9e9e9;box-shadow:none}
+ .app:has(.videoFeed) .bottomNav button{color:#252525;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:14px;padding:12px;font-size:15px}
+ .app:has(.videoFeed) .bottomNav button.navActive{color:#fe2c55}
+ .app:has(.videoFeed) .videoPage .videoActions{right:-72px!important}
+ .app:has(.videoFeed) .videoPage{overflow:visible}
+ .app:has(.videoFeed) .videoPage>video{border-radius:12px}
+ .app:has(.videoFeed) .videoShade{border-radius:12px;pointer-events:none}
+ .app:has(.videoFeed) .videoPage .videoActions button{color:#252525}
+ .app:has(.videoFeed) .videoPage .videoActions .feedFollowAvatar{color:white}
+ .app:has(.videoFeed) .videoPage .soundDisc{right:-65px!important}
+}
